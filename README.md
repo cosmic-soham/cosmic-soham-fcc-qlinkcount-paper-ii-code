@@ -120,12 +120,11 @@ Scientific scope and limitations
 - No SU(3)/QCD, proton or neutron bound-state calculation, particle-mass prediction, continuum limit, thermodynamic limit or rotor-limit result is claimed.
 - A Planck-length hard floor is not imposed in the Hamiltonian or numerical calculation.
 
-Licensing
+ Licensing
 
-This repository uses separate licences for different components:
-
-- **Source code:** MIT License. See `LICENSE`.
-- **Numerical data, generated figures and documentation:** Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE-CC-BY-4.0`.
+- Source code and calculation scripts: MIT License (`LICENSE`).
+- Numerical data, generated figures, and designated research documentation: CC BY 4.0 (`LICENSE-CC-BY-4.0.md`).
+- Third-party materials retain their respective licenses.
 
 Third-party libraries retain their respective licences.
 
