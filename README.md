@@ -119,9 +119,18 @@ Scientific scope and limitations
 - Four fermionic modes are four matter flavours in this model. They are not QCD colour, a Dirac spinor, an electron or quarks.
 - No SU(3)/QCD, proton or neutron bound-state calculation, particle-mass prediction, continuum limit, thermodynamic limit or rotor-limit result is claimed.
 - A Planck-length hard floor is not imposed in the Hamiltonian or numerical calculation.
-License
-This repository is licensed under the MIT License. Copyright (c) 2026 Soham Pramod Deshmukh. The full license text is provided in the LICENSE file at the repository root. Third-party libraries and other externally sourced materials retain their respective licenses.
+
+Licensing
+
+This repository uses separate licences for different components:
+
+- **Source code:** MIT License. See `LICENSE`.
+- **Numerical data, generated figures and documentation:** Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE-CC-BY-4.0`.
+
+Third-party libraries retain their respective licences.
+
 Citation
+
 If you use this repository, its source code, numerical data, or generated figures, please cite the archived software release:
 Deshmukh, S. P. (2026). FCC-QLinkCount Paper II Code and Data: Finite-Spin U(1) Quantum-Link Dynamics on a Tetrahedral FCC Delaunay Cluster (Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24886230
 
